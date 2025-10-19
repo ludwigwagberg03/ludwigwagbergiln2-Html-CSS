@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Playfair Display, Open Sans, Helvetica Neue, Helvetica, "sans-serif";
+    background-color: rgba(19, 46, 56, 1);
+}
+
+.mobile-only {
+    display: none;
+}
+
+.inter-Playfair {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    color: #c9ba76;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 12rem;
+}
+
+.menu h1 {
+    padding: 3rem 0 5rem 0;
+    font-size: 60px;
+}
+
+.lunch-menu-week {
+    font-size: 40px;
+    padding-bottom: 1rem;
+}
+
+.menu-info {
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 1.5rem;
+    font-size: 20px;
+}
+
+.weekday-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 1.5rem;
+    text-align: center;
+}
+
+.weekday-menu h3 {
+    padding-bottom: 0.75rem;
+}
+
+.weekday-menu ul li {
+    list-style: none;
+    font-size: 16px;
+}
+
+.special-options {
+    font-size: 28px;
+}
+
+.ingredients {
+    padding-bottom: 1rem;
+    font-style: italic;
+}
+
+.lunchavhämtning {
+    padding-bottom: 0.5rem;
+    font-style: italic;
+    font-size: 18px;
+}
+
+
+@media (max-width: 440px) {
+    .mobile-only {
+        display: block;
+    }
+
+    .header {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+    }
+
+    .mobile-nav {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 1rem;
+    }
+
+    .mobile-home-btn {
+        width: auto;
+        height: 2rem;
+        color: #c9ba76;
+        font-size: 20px;
+    }
+
+    .mobile-header-menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        cursor: pointer;
+        height: 1rem;
+        width: 1.5rem;
+    }
+
+    .mobile-header-menu span {
+        display: block;
+        height: 0.1rem;
+        background-color: #c9ba76;
+    }
+
+    .mobile-header-menu span:first-child {
+        height: 0.15rem;
+        border-radius: 2px;
+    }
+
+    .mobile-header-menu span:last-child {
+        border-radius: 2px;
+        height: 0.15rem;
+    }
+
+    .mobile-slide-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100%;
+        background-color: #c9ba76;
+        transition: right 0.3s ease-in-out;
+        display: flex;
+    }
+
+    .mobile-slide-menu.active {
+        right: 0;
+    }
+
+    .mobile-menu-list {
+        display: flex;
+        flex-direction: column;
+        background-color: transparent;
+        padding-left: 1.75rem;
+        margin: 0;
+    }
+
+    .mobile-menu-list li {
+        list-style: none;
+        background-color: transparent;
+        padding-bottom: 0.75rem;
+    }
+
+    .mobile-menu-list li:first-child {
+        padding-top: 1rem;
+    }
+
+    .mobile-menu-list li:first-child a {
+        font-size: 24px;
+    }
+
+    .mobile-menu-list li a {
+        text-decoration: none;
+        color: rgba(19, 46, 56, 1);
+        background-color: transparent;
+    }
+
+    .mobile-menu-close {
+        margin-right: 1rem;
+        padding-top: 1rem;
+        border: none;
+        height: 2rem;
+        width: 2rem;
+        background-color: transparent;
+    }
+
+    .close-icon {
+        background-color: transparent;
+        stroke: rgba(19, 46, 56, 1);
+    }
+
+    .header-logo {
+        align-self: center;
+        height: 20rem;
+        width: 20rem;
+    }   
+    .menu {
+        padding-bottom: 10rem;
+    }
+    .desktop-only {
+        display: none;
+    }
+}
